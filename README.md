@@ -138,6 +138,22 @@ Judges can sign up with any email on the public demo link. Demo pharmacies (mark
 
 <!-- Add the public URL and any shared demo account here after deploying. -->
 
+## How it was built
+
+**1. Starting from the template.** The project began from Agent-Native's chat template, with public pages opened up for pharmacists who have no account.
+
+**2. The data.** Medicines, areas and pharmacies came next, including matching a brand name such as "Ventolin" to the actual medicine.
+
+**3. The live board.** The search was built with virtual pharmacies that reply by themselves, so the whole flow could be tried before any real pharmacist was involved.
+
+**4. The agent.** It was then taught to read replies, look at the same board as the user and ask again later in watch mode.
+
+**5. Two ways to answer.** The reply-link page came before Telegram. Both use the same functions, so an answer is handled the same way wherever it comes from.
+
+**6. A backup reader.** If the agent hasn't read a message within 60 seconds, a rule-based reader takes over so no card is left waiting.
+
+[`PROGRESS.md`](PROGRESS.md) has the notes for each phase.
+
 ## Limitations
 
 - Pharmacies must connect once (a Telegram bot can't message someone who hasn't pressed Start).
